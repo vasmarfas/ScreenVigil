@@ -1,6 +1,6 @@
 # Privacy Policy
 
-**Effective Date:** 2026-10-10
+**Effective Date:** 2026-12-29
 
 **ScreenVigil** ("we," "our," or "us") is committed to protecting your privacy. This Privacy Policy explains how we collect, use, and safeguard your information when you use our Android application (the "App").
 

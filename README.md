@@ -204,6 +204,22 @@ For 24/7 operation there are three layers of recovery: a watchdog inside the cam
 
 Kotlin, Compose, `minSdk 23`. No image processing library — the whole pipeline is one loop over a `ByteArray`. 53 unit tests cover the frame maths, both motion thresholds, the light-change filter, the brightness curve and quiet hours across midnight.
 
-## Licence
+## License
 
-[PolyForm Noncommercial License 1.0.0](LICENSE). Free for personal use, study, and modification; forking to submit a pull request is the normal, welcome way to contribute; no commercial use without a separate agreement. Rebranding a fork or shipping it to other users as an independent app isn't allowed. See [NOTICE.md](NOTICE.md) for the exact terms, [privacy-policy.md](privacy-policy.md) for what the App does with data, and [terms.md](terms.md) for the terms of use.
+Copyright (c) 2026 vasmarfas
+
+Under the [vasmarfas Personal Use License 1.0](LICENSE), you can build, use and modify ScreenVigil privately for personal, noncommercial use at no charge.
+You need prior written permission for commercial use, distribution or promoting a fork, rebranded build, port or rewrite as a separate product.
+Only the maintainer may submit the app to stores. Official builds are for personal, noncommercial use unless separate terms apply.
+Pull requests and requests for exceptions are welcome. For reuse with credit or a commercial license, [open an issue](https://github.com/vasmarfas/ScreenVigil/issues) or email [admin@vasmarfas.com](mailto:admin@vasmarfas.com).
+
+The APK includes the [project details](PROJECT.txt), the project license and the [Apache 2.0 license](licensing/third-party/Apache-2.0.txt) for AndroidX, Kotlin and coroutines.
+
+See the [privacy policy](privacy-policy.md) and the [terms of use](terms.md).
+
+## Contributing
+
+You can fork the repository to prepare a pull request. We credit authors in the project history and [contributors list](https://github.com/vasmarfas/ScreenVigil/graphs/contributors).
+By submitting a PR you accept section 5 of [LICENSE](LICENSE). You retain authorship and allow the maintainer to modify, relicense, sublicense and use your work in free or paid versions.
+
+Check the box in the PR template to record your agreement. No separate form is needed. If you send a patch in an issue, explicitly confirm there that you accept section 5 for that patch. Bug reports need no confirmation.

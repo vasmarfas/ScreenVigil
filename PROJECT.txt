@@ -1,0 +1,3 @@
+ScreenVigil
+https://github.com/vasmarfas/ScreenVigil
+Copyright (c) 2026 vasmarfas

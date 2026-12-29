@@ -1,6 +1,6 @@
 # Terms of Use
 
-**Effective Date:** 2026-08-11
+**Effective Date:** 2026-12-29
 
 These Terms of Use ("Terms") govern your use of **ScreenVigil** (the "App"), developed by vasmarfas ("we," "our," or "us"). By downloading, installing, or using the App, you agree to these Terms. If you don't agree, don't use the App.
 
@@ -10,21 +10,17 @@ ScreenVigil is an Android app that uses the device camera to estimate room brigh
 
 ## 2. License to Use the App
 
-The App's source code is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE), with additional terms in [NOTICE.md](NOTICE.md). In short: you may install and use the App for free for any noncommercial purpose, including running it on your own devices. Commercial use — selling the App, bundling it into a paid product or service, or using it as part of a business's operations — is not licensed and requires a separate written agreement with us.
+The [vasmarfas Personal Use License 1.0](LICENSE) applies to the releases that include it. You may install, study and modify the App for private, noncommercial use. Commercial use and distribution to other users require prior written permission unless expressly allowed by the license. Earlier grants and third-party licenses remain in effect.
 
 If you obtained the App from an app store (such as Google Play), your use is also subject to that store's own terms of service, which apply alongside these Terms.
 
 ## 3. Acceptable Use
 
-Forking the project's repository to prepare and submit a pull request is the normal way to contribute, and these Terms don't restrict it. Beyond that, you agree not to:
+You may fork the official repository to prepare a pull request. By submitting a pull request you accept the contribution terms in section 5 of [LICENSE](LICENSE).
 
-- rebrand a copy or a modified version of the App — give it a different name, icon, or application ID meant to present it as an independent app, or keep the ScreenVigil name on one — and distribute either to other users;
-- publish or ship a modified version of the App to other users as a standalone alternative (an app store listing, a separate release, a built APK handed out to people who aren't contributing to it) rather than as a contribution in progress;
-- represent a modified or unofficial version of the App as being the ScreenVigil project, or as being endorsed by, affiliated with, or supported by us;
-- use the App for any commercial purpose without our prior written permission;
-- attempt to circumvent, disable, or interfere with any part of the App's operation in a way intended to harm other users or third-party systems (for example, systems you connect the App to).
+Do not distribute copies, including renamed builds, without permission. Do not present unofficial versions as official or imply that we endorse them.
 
-Improving ScreenVigil is welcome and encouraged — through pull requests, patches, and issues submitted to the official repository. See [NOTICE.md](NOTICE.md) for exactly what that means for your contribution.
+Do not attempt to circumvent, disable, or interfere with any part of the App's operation in a way intended to harm other users or third-party systems (for example, systems you connect the App to).
 
 ## 4. Third-Party Integrations
 
@@ -48,7 +44,7 @@ We may update these Terms from time to time. Material changes will be reflected 
 
 ## 9. Termination
 
-Your rights under these Terms and under the [License](LICENSE) end automatically if you violate them, subject to the cure period described in the License. You may stop using the App and uninstall it at any time.
+You may stop using the App and uninstall it at any time. The [license](LICENSE) governs termination of the rights it grants.
 
 ## 10. Contact
 

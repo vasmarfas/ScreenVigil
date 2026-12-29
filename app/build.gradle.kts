@@ -3,6 +3,21 @@ plugins {
     alias(libs.plugins.kotlin.compose)
 }
 
+abstract class LicenseAssets : Sync() {
+    @get:OutputDirectory
+    abstract val output: DirectoryProperty
+}
+
+androidComponents.onVariants { variant ->
+    val licenses = tasks.register<LicenseAssets>("${variant.name}LicenseAssets") {
+        from(rootDir) {
+            include("LICENSE", "PROJECT.txt", "licensing/third-party/Apache-2.0.txt")
+        }
+        into(output)
+    }
+    variant.sources.assets?.addGeneratedSourceDirectory(licenses, LicenseAssets::output)
+}
+
 android {
     namespace = "com.vasmarfas.screenvigil"
     compileSdk {
@@ -49,6 +64,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.runtime.ktx)
     implementation(libs.kotlinx.coroutines.android)
     testImplementation(libs.junit)
+    androidTestImplementation(platform(libs.androidx.compose.bom))
     androidTestImplementation(libs.androidx.compose.ui.test.junit4)
     androidTestImplementation(libs.androidx.espresso.core)
     androidTestImplementation(libs.androidx.junit)
